@@ -1,41 +1,23 @@
 # SeungWoo Noh
 
-Computer Engineering student at **The University of Hong Kong**. I build web applications and work with robotics software. My current interests are **backend systems, developer tools, and AI-assisted development workflows**.
+I study Computer Engineering at **The University of Hong Kong** and build backend tools and robotics software. At **i4 Technology**, I worked on a simulator for planning robot routes.
 
-## Selected public work
+**[Portfolio](https://seungwoo-portfolio-flax.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/seungwoo-noh/) · [Project index](https://seungwoo-portfolio-flax.vercel.app/projects/)
 
-### [TutorCoach](https://github.com/hkucepai/PersonalizedAITutors) · team hackathon MVP
-A personalized tutoring application with practice sessions and coaching.
-- **My contribution:** updated the PostgreSQL authentication and student-profile schema; added a Docker Compose database environment, health check, environment template, and setup documentation.
-- **Stack:** React, FastAPI, PostgreSQL, Docker.
-- [Schema commit](https://github.com/hkucepai/PersonalizedAITutors/commit/e2b78271e92da397af7bb6cfcbfa1630fc5ad516) · [Docker/setup commit](https://github.com/hkucepai/PersonalizedAITutors/commit/f3b50397589cb050eef49d9ebf83da4d981a9b2c) · [Run locally](https://github.com/hkucepai/PersonalizedAITutors#run-locally)
+[![Patrol Pro. The front sensor reading rises near a flame, while side and rear readings fall. Try the interactive illustration.](./patrol-pro.svg)](https://seungwoo-portfolio-flax.vercel.app/#patrol)
 
-### [HK Health Companion](https://github.com/Seungwoo0120/Gen-AI-Hackathon) · team student prototype
-Helps older people and caregivers organize symptoms and medicines.
-- **My contribution:** medication add/edit/delete screens, schedule inputs, sourced interaction-warning display, error handling, and related frontend tests ([PR #23](https://github.com/Seungwoo0120/Gen-AI-Hackathon/pull/23)).
-- **Stack:** Next.js, TypeScript, FastAPI, SQLite. The repository includes automated tests, a shared OpenAPI contract, and GitHub Actions checks.
-- [Mock-mode setup and demo steps](https://github.com/Seungwoo0120/Gen-AI-Hackathon#try-it) · [Team ownership](https://github.com/Seungwoo0120/Gen-AI-Hackathon/blob/main/docs/team.md)
-- Medication reminders are planned; notifications are not implemented. This is a prototype, not a medical service.
+**Patrol Pro** · I built the Arduino fire detector for our team’s patrol robot. A flame made the front reading rise and the side and rear readings fall. I measured the baseline at each position and set separate thresholds.
 
-### [SignalForge](https://github.com/Seungwoo0120/signalforge) · personal prototype
-An interactive equity-strategy research dashboard.
-- **My contribution:** frontend implementation, typed mock services, strategy presets, simulated run history/comparisons, and responsive layouts.
-- **Stack:** Next.js, TypeScript, React, Tailwind CSS, Recharts.
-- [Live prototype](https://signalforge-beryl.vercel.app) · [Setup and limitations](https://github.com/Seungwoo0120/signalforge#development)
-- Uses simulated data and browser-local storage. No real market-data feed, backend backtesting engine, or live AI integration.
+[Move the flame](https://seungwoo-portfolio-flax.vercel.app/#patrol) · [See the hardware](https://seungwoo-portfolio-flax.vercel.app/projects/patrol-pro/) · [Watch the team demo](https://youtu.be/wIAHvmdjDIE)
 
-### [Haunted Memories](https://github.com/mck0124/ENGG1340-Group55) · university team project
-A terminal escape game built with C++ and ncurses.
-- **My contribution:** main-program updates, random room/key placement, map resources, and character/UI work.
-- [My commits](https://github.com/mck0124/ENGG1340-Group55/commits/main/?author=Seungwoo0120) · [Build and controls](https://github.com/mck0124/ENGG1340-Group55#readme)
+## Both bids say 49¢. Would you trust the quote?
 
-## Other experience
+In my Python test, the market feed reports 48¢ at `10 ms` while my local order book says 49¢. Both show 49¢ at `20 ms`. The best bid alone can’t tell me whether the rest of the book is correct, so my replay waits for the full snapshot at `30 ms`.
 
-- **AI Study Planner** — team project; contributed to course-material and study-room workflows across Java/Spring, FastAPI, and React/TypeScript. Source repository is private.
-- **Matchday** — university team iOS prototype using SwiftUI and SwiftData; source repository is private.
-- **ONOFF** — team platform connecting university communities and career opportunities; contributed to application features, bug fixes, and regression tests. In development; source repository is private.
-- **i4 Technology, Hong Kong** — robotics and software development internship: ROS 2, Linux, sensor integration, localization, and IMU heading-based correction. Company code and materials remain private.
+[Step through the test](https://seungwoo-portfolio-flax.vercel.app/#orderbook) · [Python test](https://github.com/emanepe/elections/blob/99813a5c3f271a3ea474eed001df00fc913967ea/orderbook/test_diagnostics.py#L71-L84) · [Replay logic](https://github.com/emanepe/elections/blob/99813a5c3f271a3ea474eed001df00fc913967ea/orderbook/study.py#L120-L133)
 
-## Technologies
+## More work
 
-Java · Python · C/C++ · TypeScript · Linux · Docker · Git · PostgreSQL · FastAPI · React
+- **HK Health Companion** · I preserved form input on failed saves and tested the retry flow. [Team PR #23](https://github.com/Seungwoo0120/Gen-AI-Hackathon/pull/23)
+- **TutorCoach** · I updated the [PostgreSQL schema](https://github.com/hkucepai/PersonalizedAITutors/commit/e2b78271e92da397af7bb6cfcbfa1630fc5ad516) and added a [Docker Compose health check](https://github.com/hkucepai/PersonalizedAITutors/commit/f3b50397589cb050eef49d9ebf83da4d981a9b2c) for local development.
+- **SignalForge** · I built a personal dashboard for comparing simulated strategy runs. [Try it](https://signalforge-beryl.vercel.app) · [Source](https://github.com/Seungwoo0120/signalforge)
